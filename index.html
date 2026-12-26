@@ -1,0 +1,435 @@
+
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10243B">
+  <meta name="description" content="লুৎফুর রহমান আলিম (ক্যাডেট) মাদরাসার অফিসিয়াল ওয়েবসাইট।">
+  <title>লুৎফুর রহমান আলিম (ক্যাডেট) মাদরাসা</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --navy: #10243B;
+      --green: #126B50;
+      --gold: #C6A45B;
+      --cream: #F7F7F2;
+      --white: #FFFFFF;
+      --text: #263445;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Hind Siliguri', sans-serif;
+      background: var(--cream);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .topbar {
+      background: var(--navy);
+      color: white;
+      padding: 9px 6%;
+      font-size: 14px;
+      text-align: center;
+    }
+
+    header {
+      background: white;
+      padding: 15px 6%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 15px;
+      box-shadow: 0 3px 15px #10243B12;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo {
+      width: 55px;
+      height: 55px;
+      border: 2px solid var(--gold);
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      color: var(--green);
+      font-weight: 700;
+      font-size: 13px;
+      flex-shrink: 0;
+    }
+
+    .brand h1 {
+      font-size: 20px;
+      color: var(--navy);
+      line-height: 1.35;
+    }
+
+    .brand p {
+      color: #687585;
+      font-size: 13px;
+    }
+
+    nav {
+      background: var(--green);
+      color: white;
+      padding: 12px 6%;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 24px;
+    }
+
+    nav a {
+      font-size: 15px;
+      transition: 0.2s;
+    }
+
+    nav a:hover {
+      color: #F1D99B;
+    }
+
+    .hero {
+      min-height: 440px;
+      padding: 75px 8%;
+      display: flex;
+      align-items: center;
+      background:
+        linear-gradient(90deg, #10243BEE, #10243BBF),
+        url('https://images.unsplash.com/photo-1609599006353-e629aaabfeae?auto=format&fit=crop&w=1800&q=85');
+      background-size: cover;
+      background-position: center;
+      color: white;
+    }
+
+    .hero-content {
+      max-width: 720px;
+    }
+
+    .hero .tag {
+      color: #F0D28E;
+      font-size: 16px;
+      margin-bottom: 15px;
+    }
+
+    .hero h2 {
+      font-size: clamp(30px, 5vw, 48px);
+      line-height: 1.35;
+      margin-bottom: 18px;
+    }
+
+    .hero p {
+      font-size: 17px;
+      color: #E3EAF0;
+      margin-bottom: 28px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 11px 25px;
+      background: var(--gold);
+      color: var(--navy);
+      border-radius: 5px;
+      font-weight: 600;
+    }
+
+    .section {
+      padding: 65px 7%;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 35px;
+    }
+
+    .section-title h2 {
+      font-size: 30px;
+      color: var(--navy);
+    }
+
+    .section-title span {
+      display: block;
+      width: 65px;
+      height: 3px;
+      background: var(--gold);
+      margin: 10px auto;
+    }
+
+    .intro {
+      max-width: 850px;
+      margin: auto;
+      text-align: center;
+      font-size: 17px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 22px;
+    }
+
+    .card {
+      background: white;
+      padding: 27px;
+      border-radius: 9px;
+      border: 1px solid #E8E8E1;
+      box-shadow: 0 5px 20px #10243B08;
+    }
+
+    .card h3 {
+      color: var(--green);
+      font-size: 21px;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      color: #647181;
+    }
+
+    .admission {
+      background: var(--navy);
+      color: white;
+      text-align: center;
+      padding: 55px 7%;
+    }
+
+    .admission h2 {
+      font-size: 30px;
+      margin-bottom: 12px;
+      color: #F0D28E;
+    }
+
+    .admission p {
+      margin-bottom: 23px;
+    }
+
+    .notices {
+      max-width: 850px;
+      margin: auto;
+    }
+
+    .notice {
+      background: white;
+      padding: 17px 20px;
+      margin-bottom: 12px;
+      border-left: 4px solid var(--gold);
+      border-radius: 5px;
+    }
+
+    .notice strong {
+      color: var(--navy);
+    }
+
+    .contact {
+      background: white;
+    }
+
+    .contact-info {
+      text-align: center;
+      font-size: 17px;
+    }
+
+    .contact-info p {
+      margin: 8px 0;
+    }
+
+    footer {
+      background: #0B1B2D;
+      color: #DCE4EA;
+      text-align: center;
+      padding: 28px 6%;
+      font-size: 14px;
+    }
+
+    footer strong {
+      color: #F0D28E;
+    }
+
+    @media (max-width: 650px) {
+      header {
+        padding: 12px 4%;
+      }
+
+      .brand h1 {
+        font-size: 16px;
+      }
+
+      .brand p {
+        font-size: 11px;
+      }
+
+      .logo {
+        width: 45px;
+        height: 45px;
+      }
+
+      nav {
+        gap: 12px 18px;
+        padding: 12px 4%;
+      }
+
+      nav a {
+        font-size: 14px;
+      }
+
+      .hero {
+        min-height: 390px;
+        padding: 55px 6%;
+      }
+
+      .hero p {
+        font-size: 15px;
+      }
+
+      .section {
+        padding: 48px 6%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="topbar">
+    লুৎফুর রহমান সড়ক, নতুল্লাবাদ, বরিশাল
+  </div>
+
+  <header>
+    <div class="brand">
+      <div class="logo">LRMM</div>
+      <div>
+        <h1>লুৎফুর রহমান আলিম<br>(ক্যাডেট) মাদরাসা</h1>
+        <p>শিক্ষা, শৃঙ্খলা ও নৈতিকতার সমন্বয়</p>
+      </div>
+    </div>
+  </header>
+
+  <nav>
+    <a href="#home">হোম</a>
+    <a href="#about">পরিচিতি</a>
+    <a href="#education">শিক্ষা কার্যক্রম</a>
+    <a href="#admission">ভর্তি</a>
+    <a href="#notice">নোটিশ</a>
+    <a href="#contact">যোগাযোগ</a>
+  </nav>
+
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="tag">স্বাগতম আমাদের প্রতিষ্ঠানে</div>
+      <h2>আধুনিক শিক্ষার সঙ্গে ইসলামী মূল্যবোধের সমন্বয়</h2>
+      <p>
+        লুৎফুর রহমান আলিম (ক্যাডেট) মাদরাসার
+        অফিসিয়াল ওয়েবসাইটে আপনাকে স্বাগতম।
+      </p>
+      <a href="#about" class="btn">আরও জানুন</a>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="section-title">
+      <h2>আমাদের পরিচিতি</h2>
+      <span></span>
+    </div>
+    <div class="intro">
+      <p>
+        লুৎফুর রহমান আলিম (ক্যাডেট) মাদরাসা সম্পর্কে
+        বিস্তারিত পরিচিতি, ইতিহাস, লক্ষ্য ও উদ্দেশ্য
+        এখানে যুক্ত করা হবে।
+      </p>
+    </div>
+  </section>
+
+  <section class="section" id="education">
+    <div class="section-title">
+      <h2>শিক্ষা কার্যক্রম</h2>
+      <span></span>
+    </div>
+
+    <div class="cards">
+      <div class="card">
+        <h3>একাডেমিক কার্যক্রম</h3>
+        <p>প্রতিষ্ঠানের অনুমোদিত শ্রেণি ও পাঠ্যক্রমের তথ্য এখানে যুক্ত হবে।</p>
+      </div>
+
+      <div class="card">
+        <h3>ইসলামী শিক্ষা</h3>
+        <p>প্রতিষ্ঠানে পরিচালিত ইসলামী শিক্ষার বিস্তারিত তথ্য এখানে যুক্ত হবে।</p>
+      </div>
+
+      <div class="card">
+        <h3>সহশিক্ষা কার্যক্রম</h3>
+        <p>প্রতিষ্ঠানের প্রকৃত সহশিক্ষা কার্যক্রমের বিবরণ এখানে যুক্ত হবে।</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="admission" id="admission">
+    <h2>ভর্তি সংক্রান্ত তথ্য</h2>
+    <p>ভর্তি বিজ্ঞপ্তি, যোগ্যতা ও প্রয়োজনীয় তথ্য জানতে যোগাযোগ করুন।</p>
+    <a href="#contact" class="btn">যোগাযোগ করুন</a>
+  </section>
+
+  <section class="section" id="notice">
+    <div class="section-title">
+      <h2>নোটিশ বোর্ড</h2>
+      <span></span>
+    </div>
+
+    <div class="notices">
+      <div class="notice">
+        <strong>নোটিশ:</strong>
+        নতুন নোটিশ এখানে প্রকাশ করা হবে।
+      </div>
+      <div class="notice">
+        <strong>ভর্তি বিজ্ঞপ্তি:</strong>
+        ভর্তি সংক্রান্ত বিজ্ঞপ্তি এখানে যুক্ত করা হবে।
+      </div>
+    </div>
+  </section>
+
+  <section class="section contact" id="contact">
+    <div class="section-title">
+      <h2>যোগাযোগ</h2>
+      <span></span>
+    </div>
+
+    <div class="contact-info">
+      <p><strong>প্রতিষ্ঠান:</strong> লুৎফুর রহমান আলিম (ক্যাডেট) মাদরাসা</p>
+      <p><strong>ঠিকানা:</strong> লুৎফুর রহমান সড়ক, নতুল্লাবাদ, বরিশাল</p>
+      <p><strong>প্রধান যোগাযোগ:</strong>
+        <a href="tel:01712951422">01712-951422</a>
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    <strong>লুৎফুর রহমান আলিম (ক্যাডেট) মাদরাসা</strong>
+    <p>লুৎফুর রহমান সড়ক, নতুল্লাবাদ, বরিশাল</p>
+    <p>© <span id="year"></span> সর্বস্বত্ব সংরক্ষিত।</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+  </script>
+
+</body>
+</html>
