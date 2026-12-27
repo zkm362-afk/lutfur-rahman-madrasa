@@ -32,10 +32,29 @@ header{background:white;padding:15px 5%;display:flex;justify-content:space-betwe
 .brand h1{font-size:19px;color:var(--navy);line-height:1.35}
 .brand p{font-size:12px;color:var(--muted)}
 .header-contact{background:var(--green);color:white;padding:9px 16px;border-radius:5px;font-size:14px}
-nav{background:var(--green);color:white}
-.nav-inner{display:flex;justify-content:center;align-items:center;gap:25px;flex-wrap:wrap;padding:12px 0}
-nav a{font-size:14px}
-nav a:hover{color:#f4d994}
+
+nav {
+  background: var(--green);
+  color: white;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+nav::-webkit-scrollbar {
+  display: none;
+}
+
+nav a {
+  font-size: 14px;
+  white-space: nowrap;
+  flex-shrink: 0;
+  padding: 8px 2px;
+}
+
+nav a:hover {
+  color: #f4d994;
+}
+  
 .hero{background:linear-gradient(100deg,#10243bf2,#10243bb8),url('https://images.unsplash.com/photo-1609599006353-e629aaabfeae?auto=format&fit=crop&w=1800&q=85') center/cover;min-height:450px;display:flex;align-items:center;color:white}
 .hero-content{max-width:720px;padding:75px 0}
 .eyebrow{color:#efd18a;font-size:16px;margin-bottom:12px}
@@ -77,8 +96,20 @@ footer a:hover{color:#efd18a}
  .brand p{font-size:10px}
  .logo{width:44px;height:44px}
  .header-contact{font-size:12px;padding:7px 9px}
- .nav-inner{gap:10px 17px;padding:12px 4%}
- nav a{font-size:13px}
+ 
+.nav-inner {
+  justify-content: flex-start;
+  flex-wrap: nowrap;
+  gap: 18px;
+  padding: 8px 4%;
+  width: max-content;
+  min-width: 100%;
+}
+
+nav a {
+  font-size: 14px;
+}
+  
  .hero{min-height:390px}
  .hero-content{padding:55px 0}
  .hero p{font-size:15px}
@@ -107,12 +138,14 @@ footer a:hover{color:#efd18a}
 </header>
 
 <nav>
-    <a href="#home">হোম</a>
-    <a href="#about">পরিচিতি</a>
+  <div class="nav-inner">
+    <a href="index.html">হোম</a>
+    <a href="about.html">পরিচিতি</a>
     <a href="#education">শিক্ষা কার্যক্রম</a>
     <a href="#admission">ভর্তি</a>
     <a href="#notice">নোটিশ</a>
     <a href="#contact">যোগাযোগ</a>
+  </div>
 </nav>
 
 <main>
